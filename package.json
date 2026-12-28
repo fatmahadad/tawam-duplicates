@@ -1,0 +1,11 @@
+{
+  "name": "tawam-duplicates",
+  "version": "1.0.0",
+  "description": "A desktop duplicate-file finder: same size, then same fingerprint, then a safe delete list.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
